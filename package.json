@@ -1,0 +1,25 @@
+{
+  "name": "mcp-stdio-bridge",
+  "version": "0.1.0",
+  "description": "Minimal stdio-to-Streamable-HTTP relay so stdio-only MCP clients (Claude Desktop) can use an HTTP MCP server with a bearer token",
+  "type": "module",
+  "bin": {
+    "mcp-stdio-bridge": "bridge.js"
+  },
+  "files": [
+    "bridge.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "zod": "4.6.7"
+  }
+}
